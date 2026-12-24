@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 56" fill="none">
+  <title>Simon Joe</title>
+  <style>
+    .sj-fg { fill: #14171D; }
+    .sj-acc { fill: #18416E; }
+    .sj-deep { fill: #4A73A3; }
+    @media (prefers-color-scheme: dark) {
+      .sj-fg { fill: #EEF1F6; }
+      .sj-acc { fill: #8CB8E8; }
+      .sj-deep { fill: #4A73A3; }
+    }
+  </style>
+  <polygon class="sj-fg" points="20,6 46,6 38,16 12,16"/>
+  <polygon class="sj-deep" points="12,16 24,16 40,36 28,36"/>
+  <polygon class="sj-fg" points="14,36 40,36 32,46 6,46"/>
+  <polygon class="sj-acc" points="46,6 58,6 44,44 32,44"/>
+  <polygon class="sj-fg" points="32,44 44,44 36,52 24,52"/>
+</svg>

@@ -1,0 +1,191 @@
+/*!
+ * Paper Folio — Giscus Dark Theme
+ * Soft charcoal (#16181D) & slate-blue (#8CB8E8) Primer CSS custom property overrides.
+ * Self-contained stylesheet; safe to serve cross-origin from GitHub Pages.
+ */
+
+:root {
+  color-scheme: dark;
+}
+
+main {
+  color-scheme: dark;
+
+  /* Typography */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "SFMono-Regular", ui-monospace, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+
+  /* Syntax highlighting (aligned with src/styles/tokens.css) */
+  --color-prettylights-syntax-comment: #8B95A6;
+  --color-prettylights-syntax-constant: #8CB8E8;
+  --color-prettylights-syntax-entity: #C8A5F0;
+  --color-prettylights-syntax-storage-modifier-import: #E6E9EF;
+  --color-prettylights-syntax-entity-tag: #8FD1A6;
+  --color-prettylights-syntax-keyword: #8CB8E8;
+  --color-prettylights-syntax-string: #8FD1A6;
+  --color-prettylights-syntax-variable: #E0AE4F;
+  --color-prettylights-syntax-brackethighlighter-unmatched: #E38A8A;
+  --color-prettylights-syntax-invalid-illegal-text: #16181D;
+  --color-prettylights-syntax-invalid-illegal-bg: #E38A8A;
+  --color-prettylights-syntax-carriage-return-text: #16181D;
+  --color-prettylights-syntax-carriage-return-bg: #E38A8A;
+  --color-prettylights-syntax-string-regexp: #8FD1A6;
+  --color-prettylights-syntax-markup-list: #E0AE4F;
+  --color-prettylights-syntax-markup-heading: #8CB8E8;
+  --color-prettylights-syntax-markup-italic: #E6E9EF;
+  --color-prettylights-syntax-markup-bold: #E6E9EF;
+  --color-prettylights-syntax-markup-deleted-text: #E38A8A;
+  --color-prettylights-syntax-markup-deleted-bg: #2B1B1D;
+  --color-prettylights-syntax-markup-inserted-text: #8FD1A6;
+  --color-prettylights-syntax-markup-inserted-bg: #1A2621;
+  --color-prettylights-syntax-markup-changed-text: #E0AE4F;
+  --color-prettylights-syntax-markup-changed-bg: #2A2316;
+  --color-prettylights-syntax-markup-ignored-text: #9BA4B4;
+  --color-prettylights-syntax-markup-ignored-bg: #212D3F;
+  --color-prettylights-syntax-meta-diff-range: #C8A5F0;
+  --color-prettylights-syntax-brackethighlighter-angle: #9BA4B4;
+  --color-prettylights-syntax-sublimelinter-gutter-mark: #6D7789;
+  --color-prettylights-syntax-constant-other-reference-link: #8CB8E8;
+
+  /* Canvas & text */
+  --color-canvas-default: #16181D;
+  --color-canvas-overlay: #21252E;
+  --color-canvas-inset: #1D2129;
+  --color-canvas-subtle: #1D2027;
+  --color-fg-default: #E6E9EF;
+  --color-fg-muted: #9BA4B4;
+  --color-fg-subtle: #828B9B;
+  --color-fg-on-emphasis: #16181D;
+
+  /* Borders */
+  --color-border-default: #2B303A;
+  --color-border-muted: #242933;
+  --color-border-subtle: rgba(230, 233, 239, 0.08);
+  --color-border-overlay: #3B4252;
+  --color-neutral-muted: rgba(155, 164, 180, 0.18);
+  --color-neutral-subtle: #1D2027;
+
+  /* Accent (lightened slate-blue matching tokens.css) */
+  --color-accent-fg: #8CB8E8;
+  --color-accent-emphasis: #5E95D1;
+  --color-accent-muted: rgba(140, 184, 232, 0.36);
+  --color-accent-subtle: #212D3F;
+
+  /* Semantic states (matching GitHub Alerts palette) */
+  --color-success-fg: #66B083;
+  --color-success-emphasis: #4C9468;
+  --color-success-muted: rgba(102, 176, 131, 0.36);
+  --color-success-subtle: #1A2621;
+  --color-attention-fg: #E0AE4F;
+  --color-attention-emphasis: #C69334;
+  --color-attention-muted: rgba(224, 174, 79, 0.36);
+  --color-attention-subtle: #2A2316;
+  --color-danger-fg: #E38A8A;
+  --color-danger-emphasis: #C86A6A;
+  --color-danger-muted: rgba(227, 138, 138, 0.36);
+  --color-danger-subtle: #2B1B1D;
+  --color-done-fg: #B194E0;
+  --color-done-subtle: #241D30;
+
+  /* Buttons */
+  --color-btn-text: #E6E9EF;
+  --color-btn-bg: #21252E;
+  --color-btn-border: #343A46;
+  --color-btn-shadow: 0 0 transparent;
+  --color-btn-inset-shadow: 0 0 transparent;
+  --color-btn-hover-bg: #2A2F3B;
+  --color-btn-hover-border: #6D7789;
+  --color-btn-active-bg: #1D2027;
+  --color-btn-active-border: #6D7789;
+  --color-btn-selected-bg: #212D3F;
+
+  --color-btn-primary-text: #16181D;
+  --color-btn-primary-bg: #8CB8E8;
+  --color-btn-primary-border: #8CB8E8;
+  --color-btn-primary-shadow: 0 0 transparent;
+  --color-btn-primary-inset-shadow: 0 0 transparent;
+  --color-btn-primary-hover-bg: #B0D0F2;
+  --color-btn-primary-hover-border: #B0D0F2;
+  --color-btn-primary-selected-bg: #B0D0F2;
+  --color-btn-primary-selected-shadow: 0 0 transparent;
+  --color-btn-primary-disabled-text: rgba(22, 24, 29, 0.55);
+  --color-btn-primary-disabled-bg: #4F6887;
+  --color-btn-primary-disabled-border: #4F6887;
+
+  /* Action list, segmented control & reactions */
+  --color-action-list-item-default-hover-bg: #21252E;
+  --color-segmented-control-bg: #1D2027;
+  --color-segmented-control-button-bg: #21252E;
+  --color-segmented-control-button-selected-border: #6D7789;
+  --color-social-reaction-bg-hover: #242933;
+  --color-social-reaction-bg-reacted-hover: #293A52;
+
+  /* Scale anchors */
+  --color-scale-gray-7: #242933;
+  --color-scale-blue-8: #212D3F;
+  --color-scale-blue-4: #8CB8E8;
+
+  /* Primer shadow tokens */
+  --color-primer-shadow-inset: 0 0 transparent;
+  --color-primer-shadow-focus: 0 0 0 3px rgba(140, 184, 232, 0.25);
+
+  /* Giscus semantic extensions */
+  --color-scale-white: #E6E9EF;
+  --color-page-header-bg: #16181D;
+}
+
+main .gsc-main,
+main .gsc-comments {
+  font-family: var(--font-sans);
+}
+
+main .gsc-comment-box-tabs {
+  border-color: var(--color-border-default);
+}
+
+main .gsc-comment-box-textarea,
+main .gsc-comment-box-preview {
+  background-color: var(--color-canvas-inset);
+  border-color: var(--color-border-default);
+  color: var(--color-fg-default);
+}
+
+main .gsc-comment-box-textarea:focus {
+  border-color: var(--color-accent-fg);
+  box-shadow: var(--color-primer-shadow-focus);
+  outline: none;
+}
+
+main .gsc-reactions-popover {
+  background-color: var(--color-canvas-overlay);
+  border-color: var(--color-border-default);
+}
+
+main .gsc-social-reaction-summary-item {
+  border-color: var(--color-border-default);
+}
+
+main .gsc-social-reaction-summary-item.has-reacted {
+  background-color: var(--color-accent-subtle);
+  border-color: var(--color-accent-muted);
+  color: var(--color-accent-fg);
+}
+
+main .gsc-upvote-button {
+  border-color: var(--color-border-default);
+}
+
+main .gsc-upvote-button:hover {
+  background-color: var(--color-social-reaction-bg-hover);
+  border-color: var(--color-border-overlay);
+}
+
+main .gsc-upvote-button.has-upvoted {
+  background-color: var(--color-accent-subtle);
+  border-color: var(--color-accent-muted);
+  color: var(--color-accent-fg);
+}
+
+main .gsc-loading-image {
+  filter: invert(0.86) hue-rotate(180deg);
+}
